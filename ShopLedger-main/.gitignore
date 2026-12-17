@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.log
+*.tmp
+tmp/
+*~
+.DS_Store
+*.bak
+
+/data/*
+!/data/demo.json

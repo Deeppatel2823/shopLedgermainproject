@@ -1,0 +1,22 @@
+# Independent repositories in the workshop folder
+/ShopLedger/
+/shopLedgermainproject/
+
+# Local installs, secrets and generated files
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.log
+*.tmp
+*.bak
+*~
+tmp/
+.DS_Store
+
+# Only the synthetic dataset belongs in Git.
+/ShopLedger-main/data/*
+!/ShopLedger-main/data/demo.json

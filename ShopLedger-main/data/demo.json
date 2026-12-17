@@ -1,0 +1,45 @@
+{
+  "nextOrderId": 2002,
+  "nextSettlementId": 701,
+  "products": [
+    {
+      "id": 1, "sku": "DEMO-01", "name": "Demo Rice", "category": "Staples & Grains",
+      "unit": "bag", "hsn": "1006", "price": 300, "stock": 28, "reserved": 2, "reorderLevel": 8
+    },
+    {
+      "id": 2, "sku": "DEMO-02", "name": "Demo Butter", "category": "Dairy & Ghee",
+      "unit": "box", "hsn": "0405", "price": 200, "stock": 14, "reserved": 0, "reorderLevel": 5
+    },
+    {
+      "id": 3, "sku": "DEMO-03", "name": "Demo Sunflower Oil", "category": "Oils & Spices",
+      "unit": "bottle", "hsn": "1512", "price": 560, "stock": 18, "reserved": 0, "reorderLevel": 6
+    },
+    {
+      "id": 4, "sku": "DEMO-04", "name": "Demo Tea", "category": "Beverages & Packaged",
+      "unit": "packet", "hsn": "0902", "price": 125, "stock": 4, "reserved": 0, "reorderLevel": 5
+    }
+  ],
+  "customers": [
+    {
+      "id": 1, "name": "Demo Retail Account", "type": "Retail", "phone": "", "gstin": "",
+      "creditLimit": 3000, "openingBalance": 0, "totalBilled": 0, "totalSettled": 0, "balance": 0
+    },
+    {
+      "id": 2, "name": "Demo Wholesale Account", "type": "Wholesale", "phone": "", "gstin": "",
+      "creditLimit": 10000, "openingBalance": 0, "totalBilled": 768.6, "totalSettled": 0, "balance": 768.6
+    }
+  ],
+  "orders": [
+    {
+      "id": 2001, "date": "01/04/2025", "customer": "Demo Wholesale Account", "customerId": 2,
+      "paymentMode": "khata", "status": "completed",
+      "items": [
+        { "id": 1, "sku": "DEMO-01", "name": "Demo Rice", "hsn": "1006", "price": 300, "qty": 2 },
+        { "id": 2, "sku": "DEMO-02", "name": "Demo Butter", "hsn": "0405", "price": 200, "qty": 1 }
+      ],
+      "coupon": "SAVE10", "subtotal": 800, "discount": 80, "tax": 48.6, "total": 768.6
+    }
+  ],
+  "settlements": [],
+  "auditLog": []
+}
