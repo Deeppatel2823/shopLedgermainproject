@@ -20,13 +20,16 @@ exports.getSellableStock = getSellableStock;
 
 // returns {ok: true} or {ok: false, msg: '...'}
 exports.check = function (products, items) {
+  var requested = new Map();
   for (var i = 0; i < items.length; i++) {
     var p = find(products, items[i].id);
     if (!p) return { ok: false, msg: 'Unknown product ' + items[i].id };
 
+    // All lines for the same product share its sellable stock.
+    var qty = (requested.get(p.id) || 0) + Number(items[i].qty);
+    requested.set(p.id, qty);
     var sellable = getSellableStock(p);
-    // Keep safety buffer so wholesale reservations don't underflow
-    if (items[i].qty >= sellable) {
+    if (qty > sellable) {
       return {
         ok: false,
         msg: p.name + ' is out of stock (' + sellable + ' sellable available)'
